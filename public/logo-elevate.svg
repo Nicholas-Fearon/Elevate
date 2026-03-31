@@ -1,0 +1,39 @@
+<svg width="720" height="760" viewBox="0 0 720 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="760" fill="white"/>
+  <path
+    d="M170 315C170 259.772 214.772 215 270 215C318.026 215 352.97 248.631 399.271 295.677L407.759 304.297L416.247 295.677C462.548 248.631 497.492 215 545.518 215C600.746 215 645.518 259.772 645.518 315C645.518 370.228 600.746 415 545.518 415C497.492 415 462.548 381.369 416.247 334.323L407.759 325.703L399.271 334.323C352.97 381.369 318.026 415 270 415C214.772 415 170 370.228 170 315Z"
+    stroke="black"
+    stroke-width="38"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="545.5" cy="315.5" r="100.5" stroke="black" stroke-width="12"/>
+  <path d="M445 316C482 305 519 302 646 315" stroke="black" stroke-width="12" stroke-linecap="round"/>
+  <path d="M470 257C510 252 531 271 558 290C591 313 617 304 635 274" stroke="black" stroke-width="12" stroke-linecap="round"/>
+  <path d="M470 373C513 366 540 330 567 310C596 289 619 289 638 327" stroke="black" stroke-width="12" stroke-linecap="round"/>
+  <path d="M581 228C603 261 611 299 606 339C601 376 589 397 577 415" stroke="black" stroke-width="12" stroke-linecap="round"/>
+  <text
+    x="360"
+    y="545"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="102"
+    font-weight="900"
+    letter-spacing="3"
+    fill="black"
+  >
+    ELEVATE
+  </text>
+  <text
+    x="360"
+    y="625"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="58"
+    font-weight="800"
+    letter-spacing="9"
+    fill="black"
+  >
+    BASKETBALL
+  </text>
+</svg>
